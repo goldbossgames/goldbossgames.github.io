@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Connected · THE GOLD BOSS</title><link rel="stylesheet" href="style.css"></head><body><main>
+<h1>Almost done</h1>
+<div class="card">
+<p id="msg">Reading the sign-in result…</p>
+<p><code id="code" style="word-break:break-all;font-size:1.05rem"></code></p>
+<button id="copy" class="btn" style="border:0;display:none">Copy code</button>
+<p style="opacity:.8">This page only shows the one-time code TikTok returned. It does not store or send it anywhere.
+Paste it back to your publishing tool; it expires in a few minutes.</p>
+</div>
+<script>
+const q = new URLSearchParams(location.search);
+const code = q.get("code"), err = q.get("error");
+const msg = document.getElementById("msg"), box = document.getElementById("code"), copy = document.getElementById("copy");
+if (code) {
+  msg.textContent = "TikTok sign-in approved. Your one-time code:";
+  box.textContent = code;
+  copy.style.display = "inline-block";
+  copy.onclick = () => navigator.clipboard.writeText(code).then(() => copy.textContent = "Copied!");
+} else if (err) {
+  msg.textContent = "TikTok returned an error: " + err + " " + (q.get("error_description") || "");
+} else {
+  msg.textContent = "No code here. Start the sign-in from the publishing tool.";
+}
+</script>
+</main></body></html>
