@@ -1,12 +1,85 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>THE GOLD BOSS · Roblox tycoon games</title><meta name="description" content="THE GOLD BOSS makes Roblox tycoon games. Play Scrapyard Tycoon free on Roblox.">
-<link rel="stylesheet" href="style.css"><link rel="icon" href="boss.png"></head><body><main>
-<div class="hero" role="img" aria-label="THE GOLD BOSS banner"></div><img class="boss" src="boss.png" alt="The Gold Boss">
-<h1>THE GOLD BOSS</h1><p class="tag">Roblox tycoon games that make you rich 💰</p>
-<div class="card"><h2>Scrapyard Tycoon</h2>
-<p>Smash rusty cars, haul the scrap and build the best scrapyard in town. Hunt for the 1-in-1,000 RAINBOW scrap.</p>
-<a class="btn" href="https://www.roblox.com/games/77639187347125">Play free on Roblox</a></div>
-<div class="card"><h2>Follow</h2>
-<a class="btn" href="https://www.tiktok.com/@goldbossgames">TikTok @goldbossgames</a>
-<a class="btn" href="https://www.youtube.com/@goldbossgames">YouTube @goldbossgames</a></div>
-<footer><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></footer></main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>THE GOLD BOSS · All our Roblox games</title>
+<meta name="description" content="Play every THE GOLD BOSS Roblox game: Scrapyard Tycoon, Elf Rank Up!, Build Santa's Toys! and Dream Mall.">
+<meta property="og:title" content="THE GOLD BOSS · All our Roblox games">
+<meta property="og:description" content="Roblox games that make you rich 💰 Tap to play.">
+<meta property="og:image" content="https://goldbossgames.github.io/boss.png">
+<meta name="theme-color" content="#2b0d5c">
+<link rel="icon" href="boss.png">
+<style>
+  :root { --bg:#2b0d5c; --card:#3c1a78; --gold:#ffd640; --green:#3ccf5a; --ink:#14121a; }
+  * { box-sizing:border-box; }
+  html { background:var(--bg); }
+  body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#fff;
+         background: radial-gradient(ellipse at 50% 0%, #6a2fc2 0%, var(--bg) 55%) fixed; }
+  main { max-width:520px; margin:0 auto; padding:28px 16px 40px; }
+  .boss { width:112px; height:112px; border-radius:50%; border:4px solid var(--gold); display:block; margin:0 auto;
+          box-shadow:0 0 0 6px rgba(255,214,64,.18), 0 10px 30px rgba(0,0,0,.35); }
+  h1 { text-align:center; color:var(--gold); font-size:2rem; font-weight:900; letter-spacing:.5px; margin:14px 0 2px;
+       text-shadow:0 2px 0 rgba(0,0,0,.35); }
+  .tag { text-align:center; opacity:.88; margin:0 0 6px; }
+  .socials { display:flex; justify-content:center; gap:10px; margin:12px 0 22px; }
+  .socials a { color:#fff; text-decoration:none; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.18);
+               padding:7px 14px; border-radius:999px; font-weight:600; font-size:.92rem; }
+  .game { display:flex; align-items:center; gap:14px; background:var(--card); border-radius:18px; padding:12px;
+          margin:12px 0; text-decoration:none; color:#fff; border:2px solid transparent;
+          box-shadow:0 6px 18px rgba(0,0,0,.25); transition:transform .12s ease, border-color .12s ease; }
+  a.game:hover, a.game:focus-visible { transform:translateY(-2px); border-color:var(--gold); outline:none; }
+  .game img { width:76px; height:76px; border-radius:14px; flex:none; object-fit:cover; }
+  .info { flex:1; min-width:0; }
+  .name { font-weight:800; font-size:1.08rem; line-height:1.2; }
+  .blurb { font-size:.9rem; opacity:.85; margin-top:3px; }
+  .btn { flex:none; font-weight:800; font-size:.95rem; padding:10px 16px; border-radius:999px; background:var(--green); color:var(--ink); }
+  .soon { opacity:.72; }
+  .soon .btn { background:rgba(255,255,255,.16); color:#fff; font-weight:700; font-size:.82rem; }
+  footer { text-align:center; font-size:.82rem; opacity:.6; margin-top:28px; }
+  footer a { color:#fff; }
+</style>
+</head>
+<body>
+<main>
+  <img class="boss" src="boss.png" alt="The Gold Boss">
+  <h1>THE GOLD BOSS</h1>
+  <p class="tag">Roblox games that make you rich 💰</p>
+  <nav class="socials">
+    <a href="https://www.tiktok.com/@goldbossgames">TikTok</a>
+    <a href="https://www.youtube.com/@goldbossgames">YouTube</a>
+  </nav>
+
+  <section id="games" aria-label="Our games"></section>
+
+  <footer>
+    Not affiliated with Roblox Corporation.<br>
+    <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
+  </footer>
+</main>
+<script>
+  // One line per game. To launch a game, set live: true (its Play button links to the Roblox page).
+  const GAMES = [
+    { name: "Scrapyard Tycoon 🔨", blurb: "Smash cars, find RAINBOW scrap, build a scrap empire.",
+      icon: "games/scrapyard.jpg", url: "https://www.roblox.com/games/77639187347125", live: true },
+    { name: "Elf Rank Up! 🎄", blurb: "Go from F-tier elf to Santa's top elf.",
+      icon: "games/elf.jpg", url: "https://www.roblox.com/games/109355450265135", live: false },
+    { name: "Build Santa's Toys! 🎁", blurb: "Build and decorate toys in Santa's workshop.",
+      icon: "games/toys.jpg", url: "https://www.roblox.com/games/98267962018098", live: false },
+    { name: "Dream Mall 🛍️", blurb: "Shop, style and build your dream mall.",
+      icon: "games/dreammall.jpg", url: "", live: false },
+  ];
+  const list = document.getElementById("games");
+  for (const g of GAMES) {
+    const card = document.createElement(g.live ? "a" : "div");
+    card.className = "game" + (g.live ? "" : " soon");
+    if (g.live) { card.href = g.url; card.rel = "noopener"; }
+    card.innerHTML = `<img src="${g.icon}" alt="" loading="lazy">
+      <div class="info"><div class="name">${g.name}</div>
+      <div class="blurb">${g.blurb}</div></div>
+      <span class="btn">${g.live ? "Play" : "Coming soon"}</span>`;
+    list.appendChild(card);
+  }
+</script>
+</body>
+</html>
